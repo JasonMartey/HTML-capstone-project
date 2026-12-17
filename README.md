@@ -2,7 +2,7 @@
 
 A responsive multi-page website for Jason's Data Hub, offering affordable non-expiry mobile data bundles (MTN & Telecel) and everyday phone accessories with fast campus delivery.
 
-- Live Site: https://YOUR_VERCEL_URL.vercel.app
+- Live Site: https://https://html-capstone-project.vercel.app.app
 - GitHub Repository: https://github.com/JasonMartey/HTML-capstone-project
 
 Project Structure

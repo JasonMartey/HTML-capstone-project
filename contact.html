@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jason's Data Hub | Order &amp; Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">Jason's Data Hub</a>
+
+      <button id="menuToggle" class="menu-btn" aria-label="Toggle navigation menu">
+        &#9776;
+      </button>
+
+      <nav id="navMenu" class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Data &amp; Services</a>
+        <a href="contact.html" class="active">Order &amp; Contact</a>
+        <button id="themeToggle" class="theme-btn" type="button">Dark Mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-section">
+    <section class="page-intro">
+      <h1>Order or Send a Message</h1>
+      <p>Fill out the form below to request a data bundle or ask Jason a question.</p>
+    </section>
+
+    <div class="contact-grid">
+      <form id="orderForm" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="e.g. Kwame Mensah" required>
+          <small class="error-msg" id="nameError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="contactInfo">Phone Number (10 digits) or Email</label>
+          <input type="text" id="contactInfo" name="contactInfo" placeholder="e.g. 0541234567" required>
+          <small class="error-msg" id="contactError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="packageSelect">Select Package</label>
+          <select id="packageSelect" name="packageSelect" required>
+            <option value="">-- Choose a package --</option>
+            <option value="MTN 1GB - GHS 6">MTN 1GB - GHS 6</option>
+            <option value="MTN 3GB - GHS 15">MTN 3GB - GHS 15</option>
+            <option value="MTN 5GB - GHS 24">MTN 5GB - GHS 24</option>
+            <option value="Telecel 2GB - GHS 11">Telecel 2GB - GHS 11</option>
+            <option value="Telecel 5GB - GHS 23">Telecel 5GB - GHS 23</option>
+            <option value="USB-C Fast Cable - GHS 35">USB-C Fast Cable - GHS 35</option>
+            <option value="General Question">General Question</option>
+          </select>
+          <small class="error-msg" id="packageError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Extra Notes (optional for orders)</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write the number to credit or any question..."></textarea>
+          <small class="error-msg" id="messageError"></small>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit Request</button>
+        <p id="formSuccess" class="success-msg" role="status"></p>
+      </form>
+
+      <aside class="contact-aside card">
+        <h2>Direct Contact</h2>
+        <p><strong>Owner:</strong> Jason</p>
+        <p><strong>Email:</strong> jasonsdatahub@gmail.com</p>
+        <p><strong>Hours:</strong> Mon – Sun, 8:00 AM – 10:00 PM</p>
+        <p><strong>Location:</strong> Campus Delivery Available</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Jason's Data Hub. Built by Jason.</p>
+      <p>Email: <a href="mailto:jasonsdatahub@gmail.com">jasonsdatahub@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
